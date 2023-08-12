@@ -5,4 +5,4 @@ Run Pipeline using GitHub actions:
 
 Log execution:
 
-![](https://imagem.app/image/bmXBpG)
+![](https://imagem.app/image/bmXSCX)
