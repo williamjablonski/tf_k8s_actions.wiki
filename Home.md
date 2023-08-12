@@ -1,6 +1,6 @@
 Run Pipeline using GitHub actions:
 
-![](https://imagem.app/image/bmX3QJ)
+![](https://imagem.app/image/bmXHKm)
 
 
 Log execution:
